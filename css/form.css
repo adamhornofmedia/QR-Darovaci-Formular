@@ -1,0 +1,91 @@
+.qrdf-form {
+    max-width: 400px;
+    margin: 2rem auto;
+    text-align: center;
+}
+.qrdf-form select,
+.qrdf-form input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+}
+.qrdf-form [hidden] {
+    display: none;
+}
+.qrdf-form button {
+    padding: 0.5rem 1rem;
+    background-color: #0073aa;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.qrdf-output {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+/*
+ * QR platba – grafická pravidla dle specifikace Czech QR platba (ČBA)
+ * T = velikost nejmenšího elementu (modulu) QR kódu
+ * qrcode.min.js generuje tabulku BEZ vlastní Tiché zóny.
+ * Verze 5 → 37 modulů → T = 256/37 ≈ 7 px  |  4T ≈ 28 px  |  2T ≈ 14 px
+ */
+.qrdf-platba-wrap {
+    display: inline-block;
+    text-align: left;
+}
+/*
+ * Ohraničení QR kódu: 3 strany (top, left, right).
+ * Spodní hrana je přerušená textem – realizována ve .qrdf-platba-bottom.
+ * Tichá zóna (4T = 28 px) = padding.
+ */
+.qrdf-platba-box {
+    border-top:   1.5pt solid #000000;
+    border-left:  1.5pt solid #000000;
+    border-right: 1.5pt solid #000000;
+    border-bottom: none;
+    padding: 28px;
+    display: block;
+    background: #ffffff;
+    line-height: 0;
+}
+/*
+ * Spodní lišta (nahrazuje spodní border):
+ * [čára 2T] [text "QR Platba"] [čára do konce]
+ */
+.qrdf-platba-bottom {
+    display: flex;
+    align-items: center;
+}
+/* Levý segment spodní čáry – Mezera označení: 2T = 14 px */
+.qrdf-platba-corner-left {
+    width: 14px;
+    flex-shrink: 0;
+    border-top: 1.5pt solid #000000;
+    transform: translateY(-14px);
+}
+/* Pravý segment spodní čáry – vyplní zbytek šířky */
+.qrdf-platba-corner-right {
+    flex: 1;
+    border-top: 1.5pt solid #000000;
+    transform: translateY(-14px);
+}
+/*
+ * Označení QR kódu: Arial Bold, 16T × 4T
+ * Vertikálně pod hranu ohraničení, horizontálně na hranu QR kódu.
+ * Text sedí v mezeře spodní čáry.
+ */
+.qrdf-platba-label {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 28px;  /* 4T */
+    color: #000000;
+    white-space: nowrap;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    margin: 0 10px;
+    transform: translateY(-14px);
+}

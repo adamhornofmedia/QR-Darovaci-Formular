@@ -50,11 +50,11 @@ Umožňuje správu více účtů, předdefinované zprávy pro příjemce a gene
 
 ## ⚙️ Nastavení v administraci
 
-Najdeš v **Nastavení > QR Darovací Formulář**:
+Najdeš v hlavním menu administrace pod **QR Darovací Formulář**:
 
 - přidání/odebrání účtů
 - číslo účtu, prefix účtu (nepovinný) a kód banky
-- seznam poznámek (jedna poznámka na řádek)
+- seznam poznámek (nepovinné, jedna poznámka na řádek; bez nich se použije jméno dárce)
 - poznámka může obsahovat `{{jmeno}}`, která bude nahrazena jménem dárce
 
 ---
@@ -86,4 +86,4 @@ Plugin obsahuje [qrcode.js od davidshimjs](https://github.com/davidshimjs/qrcode
 ---
 ### 📦 Stažení pluginu
 
-Aktuální stabilní verze: [v2.1.1 – Oprava grafického zobrazení](https://github.com/adamhornofmedia/QR-Darovaci-Formular/releases)
+Stabilní verze najdeš v [Releases](https://github.com/adamhornofmedia/QR-Darovaci-Formular/releases)
