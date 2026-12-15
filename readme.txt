@@ -1,5 +1,5 @@
 === QR Darovací Formulář ===
-Contributors: adamhornofmedia
+Contributors: hornofcz
 Tags: donation, qr code, qr platba, payment, czech
 Requires at least: 5.3
 Tested up to: 7.2
