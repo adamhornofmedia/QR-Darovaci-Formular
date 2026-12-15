@@ -36,7 +36,7 @@
             const account = accounts[accountSelect.value];
             if (!account) return;
             noteSelect.replaceChildren(...account.notes.map((note) => {
-                const option = element('option', '', note.replace(/\s*\{\{jmeno\}\}\s*/gi, ' ').trim() || note);
+                const option = element('option', '', note.replace(/\s*\{\{(?:name|jmeno)\}\}\s*/gi, ' ').trim() || note);
                 option.value = note;
                 return option;
             }));
@@ -52,8 +52,8 @@
             const amount = Number(root.querySelector('.qrdf-amount').value);
             if (!account || !name || !(amount > 0)) return;
 
-            const template = account.notes.length ? noteSelect.value : '{{jmeno}}';
-            const message = toAscii(template.replace(/\{\{jmeno\}\}/gi, () => name)).substring(0, 60).trim();
+            const template = account.notes.length ? noteSelect.value : '{{name}}';
+            const message = toAscii(template.replace(/\{\{(?:name|jmeno)\}\}/gi, () => name)).substring(0, 60).trim();
 
             const wrap = element('div', 'qrdf-platba-wrap');
             const box = element('div', 'qrdf-platba-box');

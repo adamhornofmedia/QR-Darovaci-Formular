@@ -1,0 +1,194 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: QR Darovací Formulář 2.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs_CZ\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "QR Donation Form"
+msgstr "QR Darovací Formulář"
+
+msgid "QR Donation Form – Settings"
+msgstr "QR Darovací Formulář – Nastavení"
+
+msgid "The account number must have 2 to 10 digits. The prefix and bank code belong in their own fields."
+msgstr "Číslo účtu musí mít 2 až 10 číslic. Předčíslí a kód banky patří do samostatných polí."
+
+msgid "The account prefix can have at most 6 digits."
+msgstr "Prefix účtu může mít nejvýše 6 číslic."
+
+msgid "The bank code must have exactly 4 digits."
+msgstr "Kód banky musí mít přesně 4 číslice."
+
+msgid "The account number or prefix has an invalid checksum. Please check for typos."
+msgstr "Číslo účtu nebo prefix nemá platný kontrolní součet. Zkontrolujte překlep."
+
+msgid "How to use"
+msgstr "Návod k použití"
+
+msgid "1. Add a bank account"
+msgstr "1. Přidejte bankovní účet"
+
+msgid "Fill in the \"Add a new account\" section below:"
+msgstr "V části „Přidat nový účet\" níže vyplňte:"
+
+msgid "Account name"
+msgstr "Jméno účtu"
+
+msgid "shown to visitors in the form (e.g. \"Main fundraiser\")."
+msgstr "zobrazí se návštěvníkům ve formuláři (např. „Hlavní sbírka\")."
+
+msgid "Account number"
+msgstr "Číslo účtu"
+
+msgid "digits only, without the slash (e.g. 55552005)."
+msgstr "pouze číslice, bez lomítka (např. 55552005)."
+
+msgid "Account prefix"
+msgstr "Prefix účtu"
+
+msgid "optional, the part before the dash (e.g. 19)."
+msgstr "nepovinné, předčíslí účtu (např. 19)."
+
+msgid "Bank code"
+msgstr "Kód banky"
+
+msgid "four-digit Czech bank code (e.g. 2010 for Fio banka)."
+msgstr "čtyřmístný kód banky (např. 2010 pro Fio banku)."
+
+msgid "Messages"
+msgstr "Poznámky"
+
+msgid "predefined payment messages, one per line. Optional: without them, the donor's name is used as the message."
+msgstr "předdefinované zprávy pro příjemce platby, každá na samostatném řádku. Nepovinné, bez nich se do zprávy vloží jméno dárce."
+
+msgid "A message can contain the placeholder"
+msgstr "Šablona může obsahovat proměnnou"
+
+msgid "which is replaced with the name the donor enters in the form (e.g. \"Donation – {{name}}\")."
+msgstr "která bude automaticky nahrazena jménem, které dárce zadá do formuláře (např. „Dar – {{name}}\")."
+
+msgid "2. Add the form to a page"
+msgstr "2. Vložte formulář na stránku"
+
+msgid "Insert this shortcode into any page or post:"
+msgstr "Na libovolné stránce nebo příspěvku vložte shortcode:"
+
+msgid "To show only one account, use the parameter"
+msgstr "Chcete-li zobrazit jen konkrétní účet, použijte parametr"
+
+msgid "with its position (counted from 0):"
+msgstr "s pořadovým číslem (počítáno od 0):"
+
+msgid "3. How the form works"
+msgstr "3. Jak formulář funguje na webu"
+
+msgid "The donor picks a bank account (if there are several)."
+msgstr "Dárce vybere bankovní účet (pokud je jich více)."
+
+msgid "They pick a predefined message (if any are set)."
+msgstr "Vybere předdefinovanou poznámku (pokud je nastavena)."
+
+msgid "They enter their full name."
+msgstr "Zadá své jméno a příjmení."
+
+msgid "They enter the amount in CZK."
+msgstr "Zadá částku v Kč."
+
+msgid "They press the button and get a Czech QR Platba (SPD) code to scan in a mobile banking app."
+msgstr "Stiskne tlačítko – plugin vygeneruje QR kód ve formátu Czech QR platba (SPD), který lze naskenovat v mobilní bankovní aplikaci."
+
+msgid "Accounts"
+msgstr "Seznam účtů"
+
+msgid "Prefix"
+msgstr "Prefix"
+
+msgid "Actions"
+msgstr "Akce"
+
+msgid "No accounts have been added."
+msgstr "Žádné účty nejsou nastaveny."
+
+msgid "Delete"
+msgstr "Smazat"
+
+msgid "Do you really want to delete this account?"
+msgstr "Opravdu chcete smazat tento účet?"
+
+msgid "Add a new account"
+msgstr "Přidat nový účet"
+
+msgid "Account number (without the slash)"
+msgstr "Číslo účtu (bez lomítka)"
+
+msgid "Account prefix (optional)"
+msgstr "Prefix účtu (nepovinné)"
+
+msgid "Messages (one per line, use"
+msgstr "Poznámky (jedna na řádek, použijte"
+
+msgid "for the donor's name)"
+msgstr "pro jméno dárce)"
+
+msgid "Add account"
+msgstr "Přidat účet"
+
+msgid "Credits"
+msgstr "Poděkování"
+
+msgid "This plugin includes <a href=\"https://github.com/davidshimjs/qrcodejs\" target=\"_blank\" rel=\"noopener noreferrer\">qrcode.js by davidshimjs</a>."
+msgstr "Plugin obsahuje <a href=\"https://github.com/davidshimjs/qrcodejs\" target=\"_blank\" rel=\"noopener noreferrer\">qrcode.js od davidshimjs</a>."
+
+msgid "You are not allowed to do this."
+msgstr "Nemáte oprávnění."
+
+msgid "Please enter an account name."
+msgstr "Vyplňte jméno účtu."
+
+msgid "Account added."
+msgstr "Účet byl přidán."
+
+msgid "Account not found."
+msgstr "Účet nebyl nalezen."
+
+msgid "Account deleted."
+msgstr "Účet byl smazán."
+
+msgid "Scan the QR code in your banking app:"
+msgstr "Naskenujte QR kód v bankovní aplikaci:"
+
+msgid "Message:"
+msgstr "Zpráva:"
+
+msgid "The QR code could not be created."
+msgstr "QR kód se nepodařilo vytvořit."
+
+msgid "The donation form has not been set up yet. Please contact the site administrator."
+msgstr "Darovací formulář není zatím nastaven. Kontaktujte správce webu."
+
+msgid "Account"
+msgstr "Účet"
+
+msgid "Choose an account"
+msgstr "Vyberte účet"
+
+msgid "Message"
+msgstr "Poznámka"
+
+msgid "Choose a message"
+msgstr "Vyberte poznámku"
+
+msgid "Full name"
+msgstr "Jméno a příjmení"
+
+msgid "Amount (CZK)"
+msgstr "Částka (Kč)"
+
+msgid "Generate QR code"
+msgstr "Vygenerovat QR kód"

@@ -15,6 +15,7 @@ Umožňuje správu více účtů, předdefinované zprávy pro příjemce a gene
 - ✅ Podpora prefixu účtu
 - ✅ Uživatelsky přívětivá administrace
 - ✅ Jednoduchý shortcode
+- ✅ Angličtina a čeština podle jazyka webu (anglické varianty `{{name}}` a `account`)
 
 ---
 ## 🖼️ Ukázka

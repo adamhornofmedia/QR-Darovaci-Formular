@@ -15,16 +15,16 @@ Donation form that creates a Czech QR payment code (QR Platba) in the visitor's 
 Add a simple donation form to any page. The donor picks an account and a purpose, enters a name and an amount, and gets a QR code to scan in a Czech banking app.
 
 * Several bank accounts
-* Predefined payment messages with the `{{jmeno}}` placeholder for the donor's name
+* Predefined payment messages with the `{{name}}` placeholder for the donor's name
 * IBAN calculated from the Czech account number, with a check for typos
 * QR codes follow the Czech QR Platba format (SPD 1.0), in CZK
 * No external service: the code is generated in the browser, and the plugin does not store or send the donor's name or amount
 
-The plugin interface is in Czech.
+The plugin is in English and includes a Czech translation.
 
 = Usage =
 
-Insert the shortcode `[qr_darovaci_formular]`. To show only one account, add its position counted from 0: `[qr_darovaci_formular ucet="0"]`.
+Insert the shortcode `[qr_darovaci_formular]`. To show only one account, add its position counted from 0: `[qr_darovaci_formular account="0"]`.
 
 = Source code =
 
@@ -33,7 +33,7 @@ The plugin is developed at [GitHub](https://github.com/adamhornofmedia/QR-Darova
 == Installation ==
 
 1. Install and activate the plugin.
-2. Open "QR Darovací Formulář" in the admin menu and add a bank account.
+2. Open "QR Donation Form" in the admin menu and add a bank account.
 3. Insert `[qr_darovaci_formular]` into a page.
 
 == Frequently Asked Questions ==
@@ -53,5 +53,6 @@ Plain characters keep the code readable in banking apps. The message is limited 
 * Fixed: the `ucet` shortcode parameter was ignored.
 * Fixed: the form did nothing for accounts without predefined messages.
 * Fixed: only the first form on a page worked.
+* Added: English interface with a bundled Czech translation, the `{{name}}` placeholder and the `account` parameter. The older `{{jmeno}}` and `ucet` still work.
 * Added: account number validation and admin notices.
 * Changed: scripts and styles are loaded from files. HTML ids were replaced by classes starting with `qrdf-`.
