@@ -1,4 +1,4 @@
-# QR Darovací Formulář
+# Hornof Czech QR Donation Form (QR Darovací Formulář)
 
 **WordPress plugin pro generování QR kódu pro darování.**  
 Umožňuje správu více účtů, předdefinované zprávy pro příjemce a generování QR kódu přímo v prohlížeči dle [specifikace České QR platby (SPayD)](https://qr-platba.cz/pro-vyvojare/specifikace-formatu/) – bez závislosti na externím API.

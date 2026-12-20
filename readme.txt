@@ -1,10 +1,10 @@
-=== QR Darovací Formulář ===
+=== Hornof Czech QR Donation Form ===
 Contributors: hornofcz
 Tags: donation, qr code, qr platba, payment, czech
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ Add a simple donation form to any page. The donor picks an account and a purpose
 * QR codes follow the Czech QR Platba format (SPD 1.0), in CZK
 * No external service: the code is generated in the browser, and the plugin does not store or send the donor's name or amount
 
-The plugin is in English and includes a Czech translation.
+The plugin is made for Czech non-profits and associations, who may know it as "QR Darovací Formulář". It is in English and includes a Czech translation.
 
 = Usage =
 
@@ -47,6 +47,9 @@ No. It only creates a QR code with payment details. The donor sends the payment 
 Plain characters keep the code readable in banking apps. The message is limited to 60 characters.
 
 == Changelog ==
+
+= 2.2.1 =
+* Changed: the plugin is now called Hornof Czech QR Donation Form (formerly QR Darovací Formulář). The shortcode and settings stay the same.
 
 = 2.2.0 =
 * Fixed: no QR code was created for messages containing a dash such as "–".
